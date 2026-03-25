@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* resources/css/app.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+/* Style des formulaires */
+/* Style spécifique au formulaire Mes Créneaux */
+#mes-creneaux-form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+#mes-creneaux-form div {
+    margin-bottom: 15px;
+}
+
+#mes-creneaux-form label {
+    display: block;
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+#mes-creneaux-form input[type="date"],
+#mes-creneaux-form input[type="time"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #333;
+}
+
+#mes-creneaux-form input[type="date"]:focus,
+#mes-creneaux-form input[type="time"]:focus {
+    border-color: green;
+    outline: none;
+}
+
+#mes-creneaux-form button {
+    width: auto; /* La largeur sera ajustée en fonction du contenu du bouton */
+    padding: 8px 16px; /* Ajuste la taille du bouton */
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.875rem; /* Taille de la police plus petite */
+    cursor: pointer;
+    display: block; /* Pour appliquer le centrage */
+    margin: 0 auto; /* Centrer le bouton horizontalement */
+}
+
+#mes-creneaux-form button:hover {
+    background-color: darkgreen;
+}
+
+/* Style spécifique pour le formulaire de rendez-vous dans le modal */
+#rendezvous-form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#rendezvous-form .mb-3 {
+    margin-bottom: 15px;
+}
+
+#rendezvous-form label {
+    display: block;
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+#rendezvous-form input[type="date"],
+#rendezvous-form input[type="time"],
+#rendezvous-form .form-select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #333;
+}
+
+#rendezvous-form input[type="date"]:focus,
+#rendezvous-form input[type="time"]:focus,
+#rendezvous-form .form-select:focus {
+    border-color: green;
+    outline: none;
+}
+
+#rendezvous-form button {
+    width: auto; /* Ajuste la largeur du bouton en fonction du contenu */
+    padding: 8px 16px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.875rem;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto; /* Centrer le bouton */
+}
+
+#rendezvous-form button:hover {
+    background-color: darkgreen;
+}
+
+/* Style spécifique pour la liste des créneaux */
+#liste-creneaux {
+    list-style-type: none; /* Enlève les puces de la liste */
+    padding: 0;
+}
+
+#liste-creneaux li {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#liste-creneaux li form {
+    display: inline;
+}
+
+#liste-creneaux li button {
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+#liste-creneaux li button:hover {
+    background-color: darkgreen;
+}
